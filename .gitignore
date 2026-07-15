@@ -1,0 +1,11 @@
+# Python 가상환경과 실행 과정에서 만들어지는 캐시 파일은 Git에 올리지 않습니다.
+.venv/
+__pycache__/
+*.py[cod]
+
+# 테스트 도구가 생성하는 캐시 폴더입니다.
+.pytest_cache/
+
+# 운영체제가 생성할 수 있는 파일입니다.
+.DS_Store
+Thumbs.db
